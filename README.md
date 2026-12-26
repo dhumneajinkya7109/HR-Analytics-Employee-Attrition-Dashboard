@@ -34,6 +34,8 @@ An interactive Power BI dashboard that analyses attrition across 1,470 employees
 ## 🛠️ Tools Used
 
 - **Power BI Desktop** for data modelling and visualization
+- <img width="930" height="526" alt="image" src="https://github.com/user-attachments/assets/6765529c-93c5-4ab0-bcec-525b0f5f5535" />
+
 - **DAX** for KPI measures
 
 ## 📁 Dataset
